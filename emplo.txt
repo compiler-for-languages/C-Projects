@@ -1,0 +1,3 @@
+SHRIKANTH                     28   200000    SDM1
+MANIKANT                      35   300000    SDM2
+SIDRAMAPPA                    43   30000     SDM3
